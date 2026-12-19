@@ -2,7 +2,7 @@
   "name": "行深人力 Agent 系统",
   "homepage": "https://yingshuoliu2-create.github.io/xingshen-agent-system/",
   "repository": "yingshuoliu2-create/xingshen-agent-system",
-  "generated_at": "2026-12-18 18:08:21",
+  "generated_at": "2026-12-19 09:04:24",
   "endpoints": [
     "/api/system.json",
     "/api/realtime.json",
